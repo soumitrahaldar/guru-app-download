@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GURU - Join the Esports Revolution</title>
+
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-dark-primary: #0D1117;
+            --bg-dark-secondary: #161B22;
+            --accent-primary: #FF4D4D;
+            --accent-secondary: #FF8A8A;
+            --text-primary: #F0F6FC;
+            --text-secondary: #8B949E;
+            --border-color: #30363D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark-primary);
+            color: var(--text-primary);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 40px 0;
+            background: linear-gradient(180deg, #161B22 0%, #0D1117 100%);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            align-items: center;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .hero-content {
+                grid-template-columns: 2fr 1fr;
+                text-align: left;
+            }
+        }
+
+        .hero-text .subtitle {
+            font-weight: 600;
+            color: var(--accent-primary);
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .hero-image-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-logo {
+            width: 200px;
+            height: 200px;
+            border-radius: 30px;
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--accent-primary);
+            color: var(--text-primary);
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: var(--accent-secondary);
+            color: var(--bg-dark-primary);
+        }
+
+        .file-info {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section.bg-secondary {
+            background-color: var(--bg-dark-secondary);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 50px;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .step-card {
+            padding: 20px;
+        }
+
+        .step-card .step-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--accent-primary);
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .step-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .step-card p {
+            color: var(--text-secondary);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .feature-item .material-icons {
+            font-size: 2rem;
+            color: var(--accent-primary);
+            margin-top: 5px;
+        }
+        
+        .feature-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+        
+        .feature-item p {
+            color: var(--text-secondary);
+        }
+        
+        .footer {
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="subtitle">Official GURU App</span>
+                <h1>The Revolution of Mobile Esports is Here.</h1>
+                <p>Experience seamless competitive gaming with daily tournaments, secure prize pools, and a community built for champions. Your journey to esports glory starts now.</p>
+                
+                <a href="user.apk" class="cta-button" download>
+                    <span class="material-icons">download_for_offline</span>
+                    Download The App
+                </a>
+
+                <p class="file-info">Version 1.0 | 15 MB | Android Only</p>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <img src="logo.png" alt="GURU App Logo" class="hero-logo">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Get Started in 3 Easy Steps</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Download & Install</h3>
+                    <p>Get the official GURU app by clicking the download button. Install the APK on your device.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Join a Tournament</h3>
+                    <p>Create your profile, browse through dozens of daily tournaments, and join the one you want to play.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Play & Win</h3>
+                    <p>Show your skills, climb the leaderboard, and win exciting prizes. Payouts are fast and secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section bg-secondary">
+        <div class="container">
+            <h2 class="section-title">Why GURU is Different</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="material-icons">military_tech</span>
+                    <div>
+                        <h3>Fair & Competitive</h3>
+                        <p>Our smart matchmaking and anti-cheat system ensure every match is fair and balanced.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="material-icons">groups</span>
+                    <div>
+                        <h3>Thriving Community</h3>
+                        <p>Connect with fellow gamers, create teams, and become a part of the growing GURU family.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="material-icons">paid</span>
+                    <div>
+                        <h3>Guaranteed Prizes</h3>
+                        <p>We guarantee secure and timely prize payouts for all tournament winners. Your winnings are safe with us.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="material-icons">support_agent</span>
+                    <div>
+                        <h3>24/7 Support</h3>
+                        <p>Our dedicated support team is always available to help you with any issues or queries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 GURU App. All Rights Reserved. Built for the gamers, by the gamers.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
